@@ -10,7 +10,7 @@
 
 ## 빠른 다운로드 & 시작하기
 
-1. **[Releases 페이지](https://github.com/tuna-dots/InkLens-Suite/releases/latest)**에서 **`InkLens-Suite-v1.0.0-Full.zip`**을 다운로드합니다.
+1. **[Releases 페이지](https://github.com/tuna-dots/InkLens-Suite/releases/latest)**에서 최신 **`InkLens-Suite-vX.Y.Z-Full.zip`**을 다운로드합니다.
 2. 원하는 폴더에 압축을 모두 풉니다. (`.NET`, `Python`, `Node.js` 별도 설치 불필요!)
 3. **`InkLens 실행.bat`**을 실행하고 설정(`⚙`)에서 **`[ChatGPT 로그인]`**을 완료합니다.
    - 한 번 로그인하면 **`HitomiLens`**와 **`GameLens`**에도 인증과 AI 엔진이 자동 공유됩니다.
