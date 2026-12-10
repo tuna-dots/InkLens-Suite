@@ -1,0 +1,75 @@
+================================================================================
+InkLens — Third-Party Software, Model, and Font Licenses
+================================================================================
+
+This distribution bundles open-source runtimes, AI models, and SIL OFL 1.1
+commercial-friendly fonts. All third-party components remain the property of
+their respective copyright holders and are governed by their respective licenses.
+
+--------------------------------------------------------------------------------
+1. Bundled Fonts (SIL Open Font License 1.1 — Commercial Use & Embedding Permitted)
+--------------------------------------------------------------------------------
+- Comic Neue (ComicNeue-Bold.ttf)
+  Copyright (c) Craig Rozynski. License: SIL OFL 1.1.
+- Bangers (Bangers-Regular.ttf)
+  Copyright (c) Vernon Adams. License: SIL OFL 1.1.
+- Patrick Hand (PatrickHand-Regular.ttf)
+  Copyright (c) Patrick Wagesreiter. License: SIL OFL 1.1.
+- Rubik (Rubik-Bold.ttf)
+  Copyright (c) Philipp Hubert & Sebastian Fischer (Hubert & Fischer). License: SIL OFL 1.1.
+- NanumSquareRound (NanumSquareRoundB.ttf)
+  Copyright (c) NAVER Corporation. License: SIL OFL 1.1.
+- BM JUA / Jua (Jua-Regular.ttf)
+  Copyright (c) Woowa Brothers Corp. License: SIL OFL 1.1.
+- BM DoHyeon / Do Hyeon (DoHyeon-Regular.ttf)
+  Copyright (c) Woowa Brothers Corp. License: SIL OFL 1.1.
+- Noto Sans Thai (NotoSansThai-Bold.ttf)
+  Copyright (c) Google LLC. License: SIL OFL 1.1.
+- ZCOOL KuaiLe (ZCOOLKuaiLe-Regular.ttf)
+  Copyright (c) ZCOOL (zcool.com.cn). License: SIL OFL 1.1.
+
+Full SIL OFL 1.1 text: https://openfontlicense.org/open-font-license-official-text/
+
+--------------------------------------------------------------------------------
+2. Local AI Models & Pipelines
+--------------------------------------------------------------------------------
+- LaMa (Resolution-robust Large Mask Inpainting) — lama_fp32.onnx
+  Copyright (c) Samsung AI Center Moscow (SAIC-MDAL/lama).
+  License: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+
+- manga-ocr — ONNX weights
+  Copyright (c) Maciej Budyś (kha-white/manga-ocr).
+  License: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+
+- comic-text-detector — comictextdetector.pt.onnx (Optional On-Demand Download)
+  Copyright (c) dmMaze (dmMaze/comic-text-detector).
+  License: GNU General Public License v3.0 (GPL-3.0).
+  NOT bundled in InkLens Public Pro / Demo distributions. Users may optionally
+  download this model directly from the upstream open-source GitHub release
+  (https://github.com/zyddnys/manga-image-translator/releases/tag/beta-0.3)
+  inside InkLens when using speech-bubble detection.
+  Upstream repository: https://github.com/dmMaze/comic-text-detector
+  License text: https://www.gnu.org/licenses/gpl-3.0.txt
+
+--------------------------------------------------------------------------------
+3. Runtimes & Libraries
+--------------------------------------------------------------------------------
+- .NET 10 Runtime — Microsoft Corporation — MIT License
+- Microsoft Edge WebView2 SDK — Microsoft Corporation — WebView2 SDK License
+- SharpCompress (ZIP/CBZ/RAR/CBR/7Z Archive Engine) — Adam Hathcock — MIT License
+- llama.cpp (Built-in Local LLM Server Runtime) — Georgi Gerganov & Contributors — MIT License
+  Optional GGUF language models (Qwen3 4B/8B under Apache-2.0, Gemma 3 12B under Gemma Terms)
+  are NOT bundled and are downloaded directly from Hugging Face only at the user's request.
+- Node.js — OpenJS Foundation — MIT License
+- Python 3.12 Embeddable — Python Software Foundation — PSF License 2.0
+- ONNX Runtime & DirectML Execution Provider — Microsoft Corporation — MIT License
+- OpenCV (opencv-python-headless) — OpenCV Team — Apache License 2.0
+- Pillow (PIL Fork) — Secret Labs AB & Contributors — MIT-CMU License
+- NumPy — NumPy Developers — BSD-3-Clause License
+
+--------------------------------------------------------------------------------
+4. User Notice
+--------------------------------------------------------------------------------
+InkLens is a general-purpose local image studio, reference viewer, and personal
+AI typesetting tool. Please use it only with images, books, or documents you
+legally own or have permission to translate for personal reading.
